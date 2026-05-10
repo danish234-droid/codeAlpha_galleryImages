@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A premium, modern image gallery featuring stunning photography across nature, architecture, travel, portraits, and abstract categories." />
+  <title>Luminary Gallery — Curated Visual Experiences</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Animated Background ── -->
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- ── Header ── -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">Luminary</span>
+      </div>
+      <p class="header-tagline">Curated Visual Experiences</p>
+      <div class="header-stats">
+        <span class="stat"><strong id="visible-count">24</strong> Photos</span>
+        <span class="stat-dot">·</span>
+        <span class="stat"><strong>5</strong> Collections</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── Filter Bar ── -->
+  <nav class="filter-nav" aria-label="Gallery categories">
+    <div class="filter-inner">
+      <button class="filter-btn active" data-filter="all" id="filter-all">
+        <span class="filter-icon">✦</span> All
+      </button>
+      <button class="filter-btn" data-filter="nature" id="filter-nature">
+        <span class="filter-icon">🌿</span> Nature
+      </button>
+      <button class="filter-btn" data-filter="architecture" id="filter-architecture">
+        <span class="filter-icon">🏛</span> Architecture
+      </button>
+      <button class="filter-btn" data-filter="travel" id="filter-travel">
+        <span class="filter-icon">✈</span> Travel
+      </button>
+      <button class="filter-btn" data-filter="portrait" id="filter-portrait">
+        <span class="filter-icon">👤</span> Portraits
+      </button>
+      <button class="filter-btn" data-filter="abstract" id="filter-abstract">
+        <span class="filter-icon">◉</span> Abstract
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── Gallery Grid ── -->
+  <main class="gallery-section" id="gallery-main">
+    <div class="gallery-grid" id="gallery-grid">
+
+      <!-- Nature -->
+      <div class="card" data-category="nature" data-index="0">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="Majestic mountain peaks at dawn" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Alpine Dawn</h3>
+              <p>Swiss Alps · Nature</p>
+              <button class="open-lb-btn" aria-label="Open Alpine Dawn in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag nature">Nature</span>
+          <span class="card-title">Alpine Dawn</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="nature" data-index="1">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=800&q=80" alt="Tropical beach with crystal water" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Crystal Shore</h3>
+              <p>Maldives · Nature</p>
+              <button class="open-lb-btn" aria-label="Open Crystal Shore in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag nature">Nature</span>
+          <span class="card-title">Crystal Shore</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="nature" data-index="2">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=800&q=80" alt="Lush green forest with sunrays" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Forest Light</h3>
+              <p>Pacific Northwest · Nature</p>
+              <button class="open-lb-btn" aria-label="Open Forest Light in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag nature">Nature</span>
+          <span class="card-title">Forest Light</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="nature" data-index="3">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=800&q=80" alt="Powerful waterfall in nature" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Eternal Falls</h3>
+              <p>Iceland · Nature</p>
+              <button class="open-lb-btn" aria-label="Open Eternal Falls in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag nature">Nature</span>
+          <span class="card-title">Eternal Falls</span>
+        </div>
+      </div>
+
+      <!-- Architecture -->
+      <div class="card" data-category="architecture" data-index="4">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80" alt="Futuristic modern building facade" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Glass & Steel</h3>
+              <p>Dubai · Architecture</p>
+              <button class="open-lb-btn" aria-label="Open Glass and Steel in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag architecture">Architecture</span>
+          <span class="card-title">Glass & Steel</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="architecture" data-index="5">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1555993539-1732b0258235?w=800&q=80" alt="Classic European cathedral architecture" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Sacred Arches</h3>
+              <p>Rome · Architecture</p>
+              <button class="open-lb-btn" aria-label="Open Sacred Arches in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag architecture">Architecture</span>
+          <span class="card-title">Sacred Arches</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="architecture" data-index="6">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&q=80" alt="Minimalist interior design with clean lines" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Pure Space</h3>
+              <p>Tokyo · Architecture</p>
+              <button class="open-lb-btn" aria-label="Open Pure Space in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag architecture">Architecture</span>
+          <span class="card-title">Pure Space</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="architecture" data-index="7">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=800&q=80" alt="Spiral staircase geometric pattern" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Infinite Spiral</h3>
+              <p>Vienna · Architecture</p>
+              <button class="open-lb-btn" aria-label="Open Infinite Spiral in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag architecture">Architecture</span>
+          <span class="card-title">Infinite Spiral</span>
+        </div>
+      </div>
+
+      <!-- Travel -->
+      <div class="card" data-category="travel" data-index="8">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1534430480872-3498386e7856?w=800&q=80" alt="Colourful streets of a Mediterranean town" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Cinque Terre</h3>
+              <p>Italy · Travel</p>
+              <button class="open-lb-btn" aria-label="Open Cinque Terre in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag travel">Travel</span>
+          <span class="card-title">Cinque Terre</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="travel" data-index="9">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1464817739973-0128fe77aaa1?w=800&q=80" alt="Santorini white buildings and blue domes" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Blue Horizon</h3>
+              <p>Santorini · Travel</p>
+              <button class="open-lb-btn" aria-label="Open Blue Horizon in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag travel">Travel</span>
+          <span class="card-title">Blue Horizon</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="travel" data-index="10">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800&q=80" alt="Ancient temple ruins in the jungle" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Lost Temple</h3>
+              <p>Cambodia · Travel</p>
+              <button class="open-lb-btn" aria-label="Open Lost Temple in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag travel">Travel</span>
+          <span class="card-title">Lost Temple</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="travel" data-index="11">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1495562569060-2eec283d3391?w=800&q=80" alt="Hot air balloons over Cappadocia" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Sky Lanterns</h3>
+              <p>Cappadocia · Travel</p>
+              <button class="open-lb-btn" aria-label="Open Sky Lanterns in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag travel">Travel</span>
+          <span class="card-title">Sky Lanterns</span>
+        </div>
+      </div>
+
+      <!-- Portraits -->
+      <div class="card" data-category="portrait" data-index="12">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=800&q=80" alt="Dramatic portrait with studio lighting" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Silent Grace</h3>
+              <p>Studio · Portrait</p>
+              <button class="open-lb-btn" aria-label="Open Silent Grace in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag portrait">Portrait</span>
+          <span class="card-title">Silent Grace</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="portrait" data-index="13">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80" alt="Confident man portrait in urban setting" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Urban Edge</h3>
+              <p>New York · Portrait</p>
+              <button class="open-lb-btn" aria-label="Open Urban Edge in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag portrait">Portrait</span>
+          <span class="card-title">Urban Edge</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="portrait" data-index="14">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=800&q=80" alt="Elegant woman in artistic photography" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Golden Hour</h3>
+              <p>Paris · Portrait</p>
+              <button class="open-lb-btn" aria-label="Open Golden Hour in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag portrait">Portrait</span>
+          <span class="card-title">Golden Hour</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="portrait" data-index="15">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=800&q=80" alt="Woman with expressive eyes close-up" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Deep Eyes</h3>
+              <p>Studio · Portrait</p>
+              <button class="open-lb-btn" aria-label="Open Deep Eyes in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag portrait">Portrait</span>
+          <span class="card-title">Deep Eyes</span>
+        </div>
+      </div>
+
+      <!-- Abstract -->
+      <div class="card" data-category="abstract" data-index="16">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=800&q=80" alt="Colorful abstract light trails and bokeh" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Neon Dreams</h3>
+              <p>Digital Art · Abstract</p>
+              <button class="open-lb-btn" aria-label="Open Neon Dreams in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag abstract">Abstract</span>
+          <span class="card-title">Neon Dreams</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="abstract" data-index="17">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80" alt="Swirling ink in water abstract art" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Ink Flow</h3>
+              <p>Photography · Abstract</p>
+              <button class="open-lb-btn" aria-label="Open Ink Flow in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag abstract">Abstract</span>
+          <span class="card-title">Ink Flow</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="abstract" data-index="18">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="Geometric abstract pattern with vibrant colors" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Prism Break</h3>
+              <p>Design · Abstract</p>
+              <button class="open-lb-btn" aria-label="Open Prism Break in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag abstract">Abstract</span>
+          <span class="card-title">Prism Break</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="abstract" data-index="19">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1560762484-813fc97650a0?w=800&q=80" alt="Flowing fabric in motion abstract shot" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Silk Wave</h3>
+              <p>Photography · Abstract</p>
+              <button class="open-lb-btn" aria-label="Open Silk Wave in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag abstract">Abstract</span>
+          <span class="card-title">Silk Wave</span>
+        </div>
+      </div>
+
+      <!-- Extra cards for richness -->
+      <div class="card" data-category="nature" data-index="20">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?w=800&q=80" alt="Desert sand dunes at sunset" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Desert Gold</h3>
+              <p>Sahara · Nature</p>
+              <button class="open-lb-btn" aria-label="Open Desert Gold in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag nature">Nature</span>
+          <span class="card-title">Desert Gold</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="travel" data-index="21">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=800&q=80" alt="London Tower Bridge at twilight" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>London Dusk</h3>
+              <p>London · Travel</p>
+              <button class="open-lb-btn" aria-label="Open London Dusk in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag travel">Travel</span>
+          <span class="card-title">London Dusk</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="architecture" data-index="22">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1544613616-6c1b2f70b803?w=800&q=80" alt="Abstract building geometry with symmetry" loading="lazy" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Symmetry</h3>
+              <p>Singapore · Architecture</p>
+              <button class="open-lb-btn" aria-label="Open Symmetry in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag architecture">Architecture</span>
+          <span class="card-title">Symmetry</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="abstract" data-index="23">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1550684376-efcommonjs-f03c3d162f-7c7acc90dbf7?w=800&q=80" alt="Colorful paint splash abstract art" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1547826039-bfc35e0f1ea8?w=800&q=80'" />
+          <div class="card-overlay">
+            <div class="overlay-content">
+              <h3>Color Burst</h3>
+              <p>Studio Art · Abstract</p>
+              <button class="open-lb-btn" aria-label="Open Color Burst in lightbox">View Full</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="category-tag abstract">Abstract</span>
+          <span class="card-title">Color Burst</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Empty state -->
+    <div class="empty-state" id="empty-state" aria-live="polite">
+      <div class="empty-icon">◈</div>
+      <h3>No photos in this collection</h3>
+      <p>Try selecting a different category</p>
+    </div>
+  </main>
+
+  <!-- ── Lightbox ── -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox" aria-hidden="true">
+    <div class="lb-backdrop" id="lb-backdrop"></div>
+
+    <button class="lb-close" id="lb-close" aria-label="Close lightbox">✕</button>
+
+    <button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="15 18 9 12 15 6"></polyline>
+      </svg>
+    </button>
+
+    <div class="lb-content">
+      <div class="lb-img-container">
+        <img class="lb-img" id="lb-img" src="" alt="" />
+        <div class="lb-spinner" id="lb-spinner" aria-hidden="true"></div>
+      </div>
+      <div class="lb-info">
+        <h2 class="lb-title" id="lb-title"></h2>
+        <p class="lb-meta" id="lb-meta"></p>
+        <div class="lb-counter">
+          <span id="lb-current">1</span> / <span id="lb-total">24</span>
+        </div>
+
+        <!-- Image filter controls -->
+        <div class="lb-filters">
+          <span class="lb-filters-label">Filters</span>
+          <div class="lb-filter-btns">
+            <button class="lb-filter-btn active" data-css-filter="none" id="lbf-none">Original</button>
+            <button class="lb-filter-btn" data-css-filter="grayscale(100%)" id="lbf-bw">B&W</button>
+            <button class="lb-filter-btn" data-css-filter="sepia(80%)" id="lbf-sepia">Sepia</button>
+            <button class="lb-filter-btn" data-css-filter="saturate(200%) contrast(110%)" id="lbf-vivid">Vivid</button>
+            <button class="lb-filter-btn" data-css-filter="hue-rotate(180deg)" id="lbf-cool">Cool</button>
+            <button class="lb-filter-btn" data-css-filter="contrast(150%) brightness(80%)" id="lbf-drama">Drama</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button class="lb-nav lb-next" id="lb-next" aria-label="Next image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+    </button>
+
+    <!-- Thumbnail strip -->
+    <div class="lb-thumbnails" id="lb-thumbnails" role="list"></div>
+  </div>
+
+  <!-- ── Footer ── -->
+  <footer class="site-footer">
+    <p>Crafted with ♥ · Luminary Gallery · Images via <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
